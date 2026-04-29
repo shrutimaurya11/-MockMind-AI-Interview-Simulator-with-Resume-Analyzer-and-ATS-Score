@@ -113,4 +113,4 @@ GROQ_API_KEY=your_groq_api_key_here
 
 ## 👩‍💻 Built By
 
-**Shruti Maurya** — Built for Cognizant ACE Team Campus Hiring 2026
+**Shruti Maurya** 
