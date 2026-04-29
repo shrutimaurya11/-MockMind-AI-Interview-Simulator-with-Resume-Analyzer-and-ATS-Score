@@ -225,33 +225,7 @@ def page_setup():
 
     num_q = st.slider("Number of questions", min_value=4, max_value=12, value=8, step=2)
 
-    col_a, col_b = st.columns([2, 1])
-    with col_a:
-        start_btn = st.button("🚀 Generate Questions & Start", use_container_width=True, type="primary")
-    with col_b:
-        if st.button("💡 Load Example JD", use_container_width=True):
-            st.session_state["example_jd"] = True
-            st.rerun()
-
-    if st.session_state.get("example_jd"):
-        jd_text = """Role: Data Analyst — Cognizant Technology Solutions
-Location: Mumbai | Experience: 0-2 years (Fresher welcome)
-Responsibilities:
-- Analyse large datasets to extract business insights
-- Build dashboards and reports using Power BI / Tableau
-- Write SQL queries to pull data from relational databases
-- Work with Python (Pandas, NumPy) for data cleaning and analysis
-- Collaborate with business stakeholders to define KPIs
-Required Skills:
-- Strong SQL (JOINs, subqueries, window functions)
-- Python for data analysis (Pandas, Matplotlib)
-- Data visualisation tools (Power BI or Tableau)
-- Excel — pivot tables, VLOOKUP, dashboards
-- Good communication and presentation skills
-- Basic understanding of statistics
-Good to have: Machine learning basics, exposure to cloud (AWS/Azure)"""
-        st.session_state["example_jd"] = False
-        st.rerun()
+    start_btn = st.button("🚀 Generate Questions & Start", use_container_width=True, type="primary")
 
     if start_btn:
         if not jd_text.strip() or len(jd_text.strip()) < 50:
